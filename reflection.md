@@ -1,9 +1,7 @@
 # Reflection – AI Number Program Lab
 
 ## GitHub Repo
-
-https://github.com/Adobonator/cmsc115_unit8_lab2
-
+https://github.com/lamegirlc/cmsc115_unit8_lab2.git
 ## Iteration 1
 
 What the AI code does:
