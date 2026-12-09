@@ -23,16 +23,17 @@ https://github.com/lamegirlc/cmsc115_unit8_lab2
 ## Iteration 2
 
 **What changed:**
--
+- The method now finds the largest number instead of adding all the numbers together.
 
 **What improved:**
--
+- The basic array and negative number tests now pass.
 
 **What still failed and why:**
--
+- testEmptyArray failed because the method tries to access the first element of an empty array.
 
 **Commit message:**
--
+- Iteration 2: largest value implementation
+
 
 ---
 
